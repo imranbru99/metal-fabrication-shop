@@ -250,5 +250,7 @@ Staff: floor and traveler updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
